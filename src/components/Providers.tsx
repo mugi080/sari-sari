@@ -1,19 +1,24 @@
 'use client';
 
-import { ThemeProvider } from '@mui/material/styles';
-import CssBaseline from '@mui/material/CssBaseline';
-
+import { ThemeProvider, CssBaseline } from '@mui/material';
+import { AppRouterCacheProvider } from '@mui/material-nextjs/v15-appRouter';
 import theme from '@/theme';
 
-type ProvidersProps = {
+/**
+ * Wrap the whole app with this once (in app/layout.tsx).
+ * Use '@mui/material-nextjs/v14-appRouter' if you are on Next 14.
+ */
+export default function ThemeRegistry({
+  children,
+}: {
   children: React.ReactNode;
-};
-
-export default function Providers({ children }: ProvidersProps) {
+}) {
   return (
-    <ThemeProvider theme={theme}>
-      <CssBaseline />
-      {children}
-    </ThemeProvider>
+    <AppRouterCacheProvider options={{ enableCssLayer: true }}>
+      <ThemeProvider theme={theme} defaultMode="system">
+        <CssBaseline enableColorScheme />
+        {children}
+      </ThemeProvider>
+    </AppRouterCacheProvider>
   );
 }
