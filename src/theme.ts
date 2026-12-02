@@ -42,26 +42,26 @@ const theme = createTheme({
     dark: {
       palette: {
         primary: {
-          light: '#E06A80',
-          main: '#B02A45', // lifted maroon so it stays readable on dark
-          dark: '#800020',
-          contrastText: '#FFFFFF',
+          light: '#FFFFFF',
+          main: '#FFFFFF', // white accent instead of maroon
+          dark: '#D9D9D9',
+          contrastText: '#0A0A0A',
         },
         secondary: {
-          light: '#FFFFFF',
-          main: '#F2F2F2',
-          dark: '#CFCFCF',
-          contrastText: '#111111',
+          light: '#E5E5E5',
+          main: '#D4D4D4',
+          dark: '#A3A3A3',
+          contrastText: '#0A0A0A',
         },
         background: {
-          default: '#140D0F', // deep wine-black
-          paper: '#1E1417',
+          default: '#0A0A0A', // near-black
+          paper: '#141414',
         },
         text: {
-          primary: '#F5ECEE',
-          secondary: '#BFA9AE',
+          primary: '#FAFAFA',
+          secondary: '#A3A3A3',
         },
-        divider: '#3A2A2E',
+        divider: '#2A2A2A',
       },
     },
   },
