@@ -141,7 +141,7 @@ export default function DashboardSidebar({
         {/* Brand: the logo toggles the sidebar */}
         <Toolbar
           sx={{
-            minHeight: '72px !important',
+            minHeight: '64px !important',
             px: collapsed ? 0 : 2.5,
             gap: 1.25,
             justifyContent: collapsed ? 'center' : 'flex-start',
